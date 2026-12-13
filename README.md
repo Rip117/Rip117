@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![LeetCode Stats](https://jacoblin.cool)
+![Leetcode Stats](https://leetcode.com/u/Spartan_Rip/))
 
 
 <!--
