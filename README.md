@@ -1,6 +1,6 @@
 ## Playing FFVII somewhere
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Spartan_Rip)
+![LeetCode Stats](https://leetcard.jacoblin.cool/Spartan_Rip?Font=Montserrat)
 
 
 <!--
