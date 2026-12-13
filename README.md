@@ -1,4 +1,4 @@
-## Hi there 👋
+## Playing FFVII somewhere
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Spartan_Rip)
 
